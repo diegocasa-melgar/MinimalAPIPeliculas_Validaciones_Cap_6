@@ -1,0 +1,444 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\repositorios\\repositorioerrores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:repositorios\\repositorioerrores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\entidades\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:entidades\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\endpoints\\actoresendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:endpoints\\actoresendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\endpoints\\peliculasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:endpoints\\peliculasendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\validaciones\\crearpeliculadtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:validaciones\\crearpeliculadtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\endpoints\\comentariosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:endpoints\\comentariosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\validaciones\\crearcomentariodtovalidacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:validaciones\\crearcomentariodtovalidacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\filtros\\filtrovalidaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:filtros\\filtrovalidaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\endpoints\\generosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:endpoints\\generosendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\filtros\\filtrovalidacionesgeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:filtros\\filtrovalidacionesgeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\filtros\\filtrodeprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:filtros\\filtrodeprueba.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\validaciones\\crearactordtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:validaciones\\crearactordtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\validaciones\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:validaciones\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\validaciones\\creargenerodtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:validaciones\\creargenerodtovalidador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\utilidades\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:utilidades\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\repositorios\\irepositoriogeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:repositorios\\irepositoriogeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\repositorios\\repositoriogeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:repositorios\\repositoriogeneros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\servicios\\almacenadorarchivosazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:servicios\\almacenadorarchivosazure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\entidades\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:entidades\\actor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\minimalapipeliculas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:minimalapipeliculas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\repositorios\\repositorioactores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:repositorios\\repositorioactores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|e:\\udemy\\2025\\minimalapipeliculas\\dtos\\creargenerodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E501AFD-9423-47C3-AA14-CBBE2813DFDC}|MinimalAPIPeliculas.csproj|solutionrelative:dtos\\creargenerodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositorioErrores.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioErrores.cs",
+              "RelativeDocumentMoniker": "Repositorios\\RepositorioErrores.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioErrores.cs",
+              "RelativeToolTip": "Repositorios\\RepositorioErrores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:58:10.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Entidades\\Error.cs",
+              "RelativeDocumentMoniker": "Entidades\\Error.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Entidades\\Error.cs",
+              "RelativeToolTip": "Entidades\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T14:56:15.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T20:05:31.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PeliculasEndpoints.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\PeliculasEndpoints.cs",
+              "RelativeDocumentMoniker": "EndPoints\\PeliculasEndpoints.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\PeliculasEndpoints.cs",
+              "RelativeToolTip": "EndPoints\\PeliculasEndpoints.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:58:24.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrearPeliculaDTOValidador.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearPeliculaDTOValidador.cs",
+              "RelativeDocumentMoniker": "Validaciones\\CrearPeliculaDTOValidador.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearPeliculaDTOValidador.cs",
+              "RelativeToolTip": "Validaciones\\CrearPeliculaDTOValidador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:57:33.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ComentariosEndpoints.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\ComentariosEndpoints.cs",
+              "RelativeDocumentMoniker": "EndPoints\\ComentariosEndpoints.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\ComentariosEndpoints.cs",
+              "RelativeToolTip": "EndPoints\\ComentariosEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:53:37.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CrearComentarioDTOValidacion.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearComentarioDTOValidacion.cs",
+              "RelativeDocumentMoniker": "Validaciones\\CrearComentarioDTOValidacion.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearComentarioDTOValidacion.cs",
+              "RelativeToolTip": "Validaciones\\CrearComentarioDTOValidacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:52:52.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FiltroValidaciones.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroValidaciones.cs",
+              "RelativeDocumentMoniker": "Filtros\\FiltroValidaciones.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroValidaciones.cs",
+              "RelativeToolTip": "Filtros\\FiltroValidaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:37:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FiltroValidacionesGeneros.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroValidacionesGeneros.cs",
+              "RelativeDocumentMoniker": "Filtros\\FiltroValidacionesGeneros.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroValidacionesGeneros.cs",
+              "RelativeToolTip": "Filtros\\FiltroValidacionesGeneros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:24:54.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FiltroDePrueba.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroDePrueba.cs",
+              "RelativeDocumentMoniker": "Filtros\\FiltroDePrueba.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Filtros\\FiltroDePrueba.cs",
+              "RelativeToolTip": "Filtros\\FiltroDePrueba.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:17:42.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Utilidades.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\Utilidades.cs",
+              "RelativeDocumentMoniker": "Validaciones\\Utilidades.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\Utilidades.cs",
+              "RelativeToolTip": "Validaciones\\Utilidades.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:01:17.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActoresEndPoints.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\ActoresEndPoints.cs",
+              "RelativeDocumentMoniker": "EndPoints\\ActoresEndPoints.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\ActoresEndPoints.cs",
+              "RelativeToolTip": "EndPoints\\ActoresEndPoints.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAD4vy8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:29:52.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CrearActorDTOValidador.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearActorDTOValidador.cs",
+              "RelativeDocumentMoniker": "Validaciones\\CrearActorDTOValidador.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearActorDTOValidador.cs",
+              "RelativeToolTip": "Validaciones\\CrearActorDTOValidador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:27:10.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-31T17:30:06.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AlmacenadorArchivosAzure.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Servicios\\AlmacenadorArchivosAzure.cs",
+              "RelativeDocumentMoniker": "Servicios\\AlmacenadorArchivosAzure.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Servicios\\AlmacenadorArchivosAzure.cs",
+              "RelativeToolTip": "Servicios\\AlmacenadorArchivosAzure.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAsAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:26:40.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MinimalAPIPeliculas.csproj",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\MinimalAPIPeliculas.csproj",
+              "RelativeDocumentMoniker": "MinimalAPIPeliculas.csproj",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\MinimalAPIPeliculas.csproj",
+              "RelativeToolTip": "MinimalAPIPeliculas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-31T16:31:54.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Actor.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Entidades\\Actor.cs",
+              "RelativeDocumentMoniker": "Entidades\\Actor.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Entidades\\Actor.cs",
+              "RelativeToolTip": "Entidades\\Actor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T16:24:42.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AutoMapperProfiles.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Utilidades\\AutoMapperProfiles.cs",
+              "RelativeDocumentMoniker": "Utilidades\\AutoMapperProfiles.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Utilidades\\AutoMapperProfiles.cs",
+              "RelativeToolTip": "Utilidades\\AutoMapperProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T15:19:06.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenerosEndPoints.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\GenerosEndPoints.cs",
+              "RelativeDocumentMoniker": "EndPoints\\GenerosEndPoints.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\EndPoints\\GenerosEndPoints.cs",
+              "RelativeToolTip": "EndPoints\\GenerosEndPoints.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:48:17.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CrearGeneroDTOValidador.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearGeneroDTOValidador.cs",
+              "RelativeDocumentMoniker": "Validaciones\\CrearGeneroDTOValidador.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Validaciones\\CrearGeneroDTOValidador.cs",
+              "RelativeToolTip": "Validaciones\\CrearGeneroDTOValidador.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:42:59.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CrearGeneroDTO.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\DTOs\\CrearGeneroDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\CrearGeneroDTO.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\DTOs\\CrearGeneroDTO.cs",
+              "RelativeToolTip": "DTOs\\CrearGeneroDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:41:09.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:38:13.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RepositorioActores.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioActores.cs",
+              "RelativeDocumentMoniker": "Repositorios\\RepositorioActores.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioActores.cs",
+              "RelativeToolTip": "Repositorios\\RepositorioActores.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:31:09.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RepositorioGeneros.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioGeneros.cs",
+              "RelativeDocumentMoniker": "Repositorios\\RepositorioGeneros.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\RepositorioGeneros.cs",
+              "RelativeToolTip": "Repositorios\\RepositorioGeneros.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwBQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:28:09.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRepositorioGeneros.cs",
+              "DocumentMoniker": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\IRepositorioGeneros.cs",
+              "RelativeDocumentMoniker": "Repositorios\\IRepositorioGeneros.cs",
+              "ToolTip": "E:\\Udemy\\2025\\MinimalAPIPeliculas\\Repositorios\\IRepositorioGeneros.cs",
+              "RelativeToolTip": "Repositorios\\IRepositorioGeneros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-27T13:28:05.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
